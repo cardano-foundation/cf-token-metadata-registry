@@ -117,6 +117,17 @@ jobs:
             done
           fi
 
+          # 1.x is a maintenance line: its images never take the `latest` tag, which belongs to the
+          # newest release line.
+          declare -a kept_tags=()
+          for tag in "${resolved_tags[@]}"; do
+            case "${tag##*:}" in
+              latest|latest-native) continue ;;
+            esac
+            kept_tags+=("${tag}")
+          done
+          resolved_tags=("${kept_tags[@]}")
+
           if [ ${#resolved_tags[@]} -eq 0 ]; then
             # Defence-in-depth: the fallback above should guarantee at
             # least one resolved tag. If we still reach this point
