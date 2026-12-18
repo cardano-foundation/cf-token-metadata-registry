@@ -75,12 +75,10 @@
         <!--
             yaci (the Cardano mini-protocol and CBOR library) is pinned on its own, so a yaci fix
             can be picked up as soon as it is released, without waiting for a yaci-store release.
-            Keep it at or above the version yaci-store brings in. yaci-store 2.0.7 brings yaci
-            0.4.7, which fixes a block with 128 to 255 transactions being read as empty (mainnet
-            block 14,053,493).
+            Keep it at or above the version yaci-store brings in (0.4.9 for yaci-store 2.0.7.3).
         -->
-        <version.yaci>0.4.7</version.yaci>
-        <version.yaci-store>2.0.7</version.yaci-store>
+        <version.yaci>0.4.9</version.yaci>
+        <version.yaci-store>2.0.7.3</version.yaci-store>
         <version.jgit>7.8.1.202611041320-r</version.jgit>
         <version.mockito>5.18.0</version.mockito>
         <version.byte-buddy>1.17.4</version.byte-buddy>
