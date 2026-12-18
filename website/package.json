@@ -11,11 +11,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.40.0",
+    "@astrojs/starlight": "^0.43.3",
     "@scalar/api-client": "^3.33.0",
     "@scalar/workspace-store": "^0.81.1",
     "@tailwindcss/vite": "4.2.2",
-    "astro": "6.4.8",
+    "astro": "7.5.2",
     "github-slugger": "^2.0.0",
     "sharp": "^0.34.2",
     "starlight-openapi": "0.25.3",
