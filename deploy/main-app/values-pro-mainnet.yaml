@@ -12,7 +12,7 @@ cf-token-metadata-registry:
     dbSchema: registry
     api:
       image:
-        tag: "1.7.1"
+        tag: "1.7.1-0f2609e"
       tokenMetadataUpdateJob:
         enabled: false
       cip113RegistryNftPolicyIds:
@@ -20,7 +20,7 @@ cf-token-metadata-registry:
     job:
       enabled: true
       image:
-        tag: "1.7.1"
+        tag: "1.7.1-0f2609e"
     ingress:
       additionalDomains:
         - tokens.cardano.org
