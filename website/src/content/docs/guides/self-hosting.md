@@ -25,6 +25,9 @@ The API listens on the port in `API_LOCAL_BIND_PORT`. The first sync indexes the
 | `cardanofoundation/cf-token-metadata-registry-api:<version>` | JVM |
 | `cardanofoundation/cf-token-metadata-registry-api:<version>-native` | GraalVM native image: faster start, less memory |
 
+For `<version>`, use the latest release on
+[GitHub](https://github.com/cardano-foundation/cf-token-metadata-registry/releases).
+
 ## Read-only instances
 
 To scale reads, run extra instances that serve the same database without indexing: the `ro` Compose profile
