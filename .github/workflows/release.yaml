@@ -1,8 +1,9 @@
 name: Create a new Release
 
+# release-please for the 1.x maintenance line. The 2.x line releases from main with its own copy of this workflow.
 on:
   push:
-    branches: ['main']
+    branches: ['releases/1_x_x']
 
   workflow_dispatch:
 
@@ -14,7 +15,10 @@ jobs:
   create_release:
     runs-on: ubuntu-latest
     steps:
+      # v5 for the make-latest option (release-please 17.12): a 1.x release must not become the repository's latest.
       - name: 🚀 release-please-action
-        uses: google-github-actions/release-please-action@v4
+        uses: googleapis/release-please-action@v5
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # A personal access token, as on main: a tag created with GITHUB_TOKEN would not start publish.yaml.
+          token: ${{ secrets.RELEASE_PLEASE_GITHUB_PAT }}
+          target-branch: releases/1_x_x
