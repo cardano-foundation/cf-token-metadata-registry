@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.0.3](https://github.com/cardano-foundation/cf-token-metadata-registry/compare/2.0.2...2.0.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** upgrade yaci-store to 2.0.7.3 and yaci to 0.4.9 ([#196](https://github.com/cardano-foundation/cf-token-metadata-registry/issues/196)) ([7feaa9d](https://github.com/cardano-foundation/cf-token-metadata-registry/commit/7feaa9dca8eae5f2611288dc0699aec7f33d9b67))
+* **docker:** require Temurin 25.0.5.1+2, which fixes CVE-2026-114938, and drop the JVM flag workaround ([#187](https://github.com/cardano-foundation/cf-token-metadata-registry/issues/187)) ([#188](https://github.com/cardano-foundation/cf-token-metadata-registry/issues/188)) ([a4ca948](https://github.com/cardano-foundation/cf-token-metadata-registry/commit/a4ca94820f3e09c79148de966b045370dd8d9669))
+
+
+### Documentation
+
+* **website:** add the CF Token Metadata Registry site ([#179](https://github.com/cardano-foundation/cf-token-metadata-registry/issues/179)) ([9368c3b](https://github.com/cardano-foundation/cf-token-metadata-registry/commit/9368c3bf4602da3d639c3d3a691e4a41572df8d8))
+
 ## [2.0.2](https://github.com/cardano-foundation/cf-token-metadata-registry/compare/2.0.1...2.0.2) (2026-11-18)
 
 
