@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.1](https://github.com/cardano-foundation/cf-token-metadata-registry/compare/1.7.0...1.7.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** upgrade yaci-store to 2.0.7.3 and yaci to 0.4.9 on the 1.x line ([#198](https://github.com/cardano-foundation/cf-token-metadata-registry/issues/198)) ([26dc6df](https://github.com/cardano-foundation/cf-token-metadata-registry/commit/26dc6df80d7e1a675e86bc01e00918ae7d099ec6))
+
 ## [1.7.0](https://github.com/cardano-foundation/cf-token-metadata-registry/compare/1.6.0...1.7.0) (2026-09-21)
 
 
